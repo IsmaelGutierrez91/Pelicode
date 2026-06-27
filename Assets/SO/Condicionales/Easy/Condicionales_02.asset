@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82491e007a52f434c9167f37e6b9bd48, type: 3}
+  m_Name: Condicionales_02
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionSO
+  Question: "\xBFCu\xE1l es la funci\xF3n de la instrucci\xF3n if en C#?"
+  CorrectAnswer: "Eval\xFAa una condici\xF3n booleana y ejecuta un bloque de c\xF3digo
+    \xFAnicamente si dicha condici\xF3n resulta verdadera"
+  IncorrectAnswers:
+  - "Declara nuevas variables dentro de un bloque de c\xF3digo para su posterior
+    uso"
+  - Imprime directamente valores en la consola sin necesidad de evaluar condiciones
+  - "Repite instrucciones en un ciclo hasta que se cumpla una condici\xF3n determinada"
+  - Define la estructura de una clase y sus miembros principales en el programa
+  - "Importa librer\xEDas externas para ampliar las funcionalidades del lenguaje"
+  - "Crea m\xE9todos personalizados que pueden ser llamados en cualquier parte"
+  - "Realiza operaciones matem\xE1ticas b\xE1sicas como suma, resta o multiplicaci\xF3n"
+  - "Maneja errores y excepciones que ocurren durante la ejecuci\xF3n del programa"
+  - "Convierte tipos de datos de un formato a otro dentro del c\xF3digo"

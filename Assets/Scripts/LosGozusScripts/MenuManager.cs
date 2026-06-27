@@ -6,8 +6,6 @@ public class MenuManager : MonoBehaviour
 {
     public RectTransform[] panels = new RectTransform[5];
     public float duration = 0.4f;
-
-    [Tooltip("Extra spacing between panels in canvas units. 0 = flush.")]
     public float panelSpacing = 0f;
 
     [Header("Nav Buttons")]

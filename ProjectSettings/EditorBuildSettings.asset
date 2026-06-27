@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
+    path: Assets/Scenes/Competitive.unity
+    guid: eae2e8423627bb4479cb6c596795aa9f
+  - enabled: 1
     path: Assets/Scenes/Game1.unity
     guid: 4bf75367f6491ed48b86503fc9a2061e
   - enabled: 1

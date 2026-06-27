@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82491e007a52f434c9167f37e6b9bd48, type: 3}
+  m_Name: Condicionales_04
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionSO
+  Question: "\xBFCu\xE1l es la forma correcta de un \"else\" en C#?. Si sabemos que
+    la expresion \"...\" es \"Console.WriteLine(\"Menor o igual\");\"."
+  CorrectAnswer: else { ... }
+  IncorrectAnswers:
+  - elseif { ... }
+  - ifelse { ... }
+  - else { ... };
+  - else; { ... }
+  - 'else: { ... }'
+  - esle { ... }
+  - else ( ... )
+  - 'else [ ... ]'
+  - else | ... |

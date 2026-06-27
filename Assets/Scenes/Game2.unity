@@ -826,10 +826,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 2145921641}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 689f152d73aa1a048a107f1973f969d2, type: 3}
+  m_Script: {fileID: 11500000, guid: eea863208af750545885a727d14527ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
-  sceneName: MainMenu
 --- !u!114 &2145921644
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -875,8 +874,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 2145921643}
-        m_TargetAssemblyTypeName: SceneLoader, Assembly-CSharp
-        m_MethodName: LoadScene
+        m_TargetAssemblyTypeName: ButtonTemporal, Assembly-CSharp
+        m_MethodName: CargarEscena
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

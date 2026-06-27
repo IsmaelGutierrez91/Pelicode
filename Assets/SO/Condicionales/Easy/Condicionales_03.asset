@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82491e007a52f434c9167f37e6b9bd48, type: 3}
+  m_Name: Condicionales_03
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionSO
+  Question: "\xBFCu\xE1l es la funci\xF3n de else en C#?"
+  CorrectAnswer: "Ejecuta un bloque de c\xF3digo alternativo cuando la condici\xF3n
+    evaluada en el if resulta ser falsa"
+  IncorrectAnswers:
+  - "Eval\xFAa una nueva condici\xF3n independiente sin relaci\xF3n con el bloque
+    anterior"
+  - "Declara constantes que no pueden ser modificadas durante la ejecuci\xF3n"
+  - Itera un conjunto de instrucciones en un bucle hasta que se cumpla un criterio
+  - Define interfaces que establecen contratos para las clases que las implementan
+  - "Maneja errores y excepciones que se producen en tiempo de ejecuci\xF3n"
+  - Crea constructores que inicializan objetos al momento de ser instanciados
+  - Imprime valores directamente en la consola sin necesidad de condicionales
+  - Convierte cadenas de texto en otros tipos de datos como enteros o decimales
+  - "Controla la gesti\xF3n de memoria utilizada por el programa en ejecuci\xF3n"
